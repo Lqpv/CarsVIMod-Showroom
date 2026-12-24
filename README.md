@@ -9,9 +9,11 @@
 
 ## السيارات
 
-| السيارة | الموديل | الرخصة |
+<!-- cars -->
+| | الموديل · Model | الرخصة · Licence |
 | --- | --- | --- |
 | Toyota Land Cruiser LC300 2024 | [Ddiaz Design](https://sketchfab.com/3d-models/2024-toyota-land-cruiser-lc300-vxr-409-tt-0937e2b405964856a1aac96f54861274) | CC BY-NC-SA 4.0 |
+<!-- /cars -->
 
 ---
 
