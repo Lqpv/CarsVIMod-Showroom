@@ -32,6 +32,36 @@
         "size": "100",
         "title": "2024land"
       }
+    },
+    {
+      "id": "land20",
+      "title": "Land Cruiser 100 (2.0 Land)",
+      "notes": [
+        "موديل بصيغة قراند 5 (yft مع ملف صوره)، ينزل كملف مضغوط واحد.",
+        "انفتح في المحرر بصوره ومقاسه يناسب سيارة الأساس dorado.",
+        "ما انجرّب في اللعبة للحين: الأنوار وخيارات الكراج عليه ما انشافت."
+      ],
+      "credit": "صاحبه ما يبي ينذكر اسمه",
+      "license": "منشور بإذن صاحبه",
+      "page": "",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip",
+      "file": "land20.zip",
+      "size": 25954729,
+      "sha256": "",
+      "open": "landstalker.yft",
+      "files": [
+        { "file": "land20.zip", "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip", "size": 25954729, "sha256": "33d14ce2be5ff709e9ce3d66144b4e623068dd624a841c5189013c6724f51c68" }
+      ],
+      "tested": "",
+      "names": "",
+      "pictures": [
+        "cars/land20/1.jpg"
+      ],
+      "made": {
+        "car": "dorado",
+        "own": "1",
+        "title": "land100"
+      }
     }
   ]
 }
