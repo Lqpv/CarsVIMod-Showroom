@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "cars": [
+    {
+      "id": "lc300",
+      "title": "Toyota Land Cruiser LC300 2024",
+      "notes": [
+        "تتركّب كسيارة مستقلة جنب سيارات اللعبة، ما تبدّل ولا سيارة.",
+        "القراج: مادة الصدام الأمامي والخلفي، الشكمان، لون الجلد، وتبديل الدركسون والكرسي والقير كلها تأثر عليها.",
+        "الأنوار الأمامية والخلفية والريوس والإشارات في أماكنها، ومعها البريك الثالث.",
+        "باقي: بعض خامات الجلد شكلها يحتاج مراجعة، واللون الثانوي والزخرفة ما لهم أثر للحين، والزجاج ما ينزل."
+      ],
+      "credit": "Ddiaz Design",
+      "license": "CC BY-NC-SA 4.0",
+      "page": "https://sketchfab.com/3d-models/2024-toyota-land-cruiser-lc300-vxr-409-tt-0937e2b405964856a1aac96f54861274",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/2024_toyota_land_cruiser_lc300_vxr_409_tt.glb",
+      "file": "2024_toyota_land_cruiser_lc300_vxr_409_tt.glb",
+      "size": 64758240,
+      "sha256": "2be3653ebaabef7930c46cdd841700c54ec786f6b41d3ba9a74642b1b7952ea8",
+      "tested": "",
+      "names": "",
+      "pictures": [
+        "cars/lc300/1.jpg",
+        "cars/lc300/2.jpg",
+        "cars/lc300/3.jpg"
+      ],
+      "made": {
+        "car": "dorado",
+        "motor": "dominator9",
+        "sound": "dominator9",
+        "own": "1",
+        "size": "100",
+        "title": "2024land"
+      }
+    }
+  ]
+}
