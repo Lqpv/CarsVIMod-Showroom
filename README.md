@@ -7,6 +7,14 @@
 - المعرض فيه موديل السيارة وإعداداتها فقط. ما فيه أي ملف من ملفات اللعبة: البرنامج يبني السيارة على لعبتك أنت.
 - كل موديل حق صاحبه، واسمه ورخصته مكتوبين مع السيارة في `index.json`.
 
+## دليل المصمم
+
+لمصممين السيارات في Blender وغيره: كيف ترسم سيارتك وتسمّي قطعها عشان تركب في اللعبة صح. By Lqpv
+
+- [دليل المصمم](guide/guide-ar.pdf): الشرح الكامل: التصدير، المقاسات، الأسماء، الأنوار، الأبواب، الداخلية، الفيزياء
+- [جدول أسماء القطع](guide/names-ar.pdf): اسم كل قطعة وخامتها مع رسمة توضح مكانها
+- [قائمة قبل التسليم](guide/checklist-ar.pdf): صفحة وحدة تراجع عليها سيارتك قبل ما تركّبها
+
 ## السيارات
 
 <!-- cars -->
@@ -26,3 +34,11 @@ Open the program, go to **Workshop** then **Gallery**, and pick a car: only that
 
 - The showroom holds a car's model and its settings only. It holds no file of the game: the program builds the car on your own game.
 - Every model belongs to its author; the author and the licence are listed with the car in `index.json`.
+
+## Designer's guide
+
+For people who draw cars in Blender and other 3D programs: how to draw a car and name its parts so it fits the game. By Lqpv
+
+- [The designer's guide](guide/guide-en.pdf): All of it: export, sizes, names, lamps, doors, cabin, physics
+- [Table of part names](guide/names-en.pdf): The name and material of every part, with a picture of where it is
+- [Final checklist](guide/checklist-en.pdf): One page to go over before you install the car
