@@ -21,8 +21,7 @@
       "names": "",
       "pictures": [
         "cars/lc300/day1.jpg",
-        "cars/lc300/day2.jpg",
-        "cars/lc300/open.jpg"
+        "cars/lc300/day2.jpg"
       ],
       "made": {
         "car": "dorado",
@@ -50,12 +49,7 @@
       "sha256": "",
       "open": "landstalker.yft",
       "files": [
-        {
-          "file": "land20.zip",
-          "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip",
-          "size": 25954729,
-          "sha256": "33d14ce2be5ff709e9ce3d66144b4e623068dd624a841c5189013c6724f51c68"
-        }
+        { "file": "land20.zip", "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip", "size": 25954729, "sha256": "33d14ce2be5ff709e9ce3d66144b4e623068dd624a841c5189013c6724f51c68" }
       ],
       "tested": "2026-12-25",
       "names": "",
@@ -96,34 +90,6 @@
         "own": "1",
         "size": "100",
         "title": "camry25"
-      }
-    },
-    {
-      "id": "lc79",
-      "title": "Toyota Land Cruiser 2016 (شاص)",
-      "notes": [
-        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
-        "الأنوار والإشارات الجانبية تشتغل، والكبوت والأبواب تفتح، والسواق جالس صح."
-      ],
-      "credit": "DR1KING100K",
-      "license": "CC BY 4.0",
-      "page": "https://sketchfab.com/3d-models/toyota-land-cruiser-2016-76-194b33a136f947b8aec574936aa8681e",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/toyota_land_cruiser_2016__76.glb",
-      "file": "toyota_land_cruiser_2016__76.glb",
-      "size": 40368364,
-      "sha256": "b54caf5db10418251574548986125e2f185d2365d03da67c4404c7ffd81af5de",
-      "tested": "2026-12-25",
-      "names": "",
-      "pictures": [
-        "cars/lc79/day1.jpg",
-        "cars/lc79/day2.jpg",
-        "cars/lc79/dusk.jpg"
-      ],
-      "made": {
-        "car": "rebel",
-        "own": "1",
-        "size": "100",
-        "title": "shas"
       }
     }
   ]
