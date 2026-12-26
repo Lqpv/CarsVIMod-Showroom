@@ -2,6 +2,42 @@
   "version": 1,
   "cars": [
     {
+      "id": "datsun240k",
+      "title": "Datsun 240K GT 1972",
+      "notes": [
+        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.4.0 أو أحدث.",
+        "معدلة بالكامل: كل قطعة مفصولة ومسمّاة، والداخلية مكمّلة.",
+        "خيارات القراج تشتغل عليها: التلبيسات، الصدامات، المرايات، والتنجيد مع الخياط.",
+        "اللوحة الخلفية أحياناً تطلع في غير مكانها."
+      ],
+      "notes_en": [
+        "Tried in the game as a new car. Needs CarsVIMod 1.4.0 or newer.",
+        "Fully reworked: every part separated and named, cabin completed.",
+        "Garage options work: wraps, bumpers, mirrors, upholstery and stitching.",
+        "The rear plate sometimes appears out of place."
+      ],
+      "credit": "Karol Miklas · Edited by Lqpv",
+      "license": "CC BY-SA 4.0",
+      "page": "https://sketchfab.com/3d-models/free-1972-datsun-240k-gt-b2303a552b444e5b8637fdf5169b41cb",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/datsun_240k_gt.glb",
+      "file": "datsun_240k_gt.glb",
+      "size": 13950808,
+      "sha256": "ae02c1abfa6cec3e590f2e9ea1d1005dabb0d85e6168b113e36e12a534df2ae6",
+      "tested": "2026-12-26",
+      "names": "",
+      "pictures": [
+        "cars/datsun240k/day1.jpg",
+        "cars/datsun240k/day2.jpg",
+        "cars/datsun240k/day3.jpg"
+      ],
+      "made": {
+        "car": "sentinelclassic2",
+        "own": "1",
+        "size": "100",
+        "title": "datsun240k"
+      }
+    },
+    {
       "id": "lc300",
       "title": "Toyota Land Cruiser LC300 2024",
       "notes": [
