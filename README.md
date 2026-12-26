@@ -24,7 +24,7 @@
 | Toyota Land Cruiser LC300 2024 | Lqpv | CC BY-SA 4.0 |
 | Land Cruiser 100 (2.0 Land) | Lqpv | CC BY-SA 4.0 |
 | Toyota Camry 2025 Hybrid (XV80) | Lqpv | CC BY-SA 4.0 |
-| GMC | .. | .. |
+| GMC | Lqpv | CC BY-SA 4.0 |
 <!-- /cars -->
 
 ---
