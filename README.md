@@ -22,7 +22,7 @@
 | --- | --- | --- |
 | Toyota Land Cruiser LC300 2024 | [..](https://sketchfab.com/3d-models/2024-toyota-land-cruiser-lc300-vxr-409-tt-0937e2b405964856a1aac96f54861274) | .. |
 | Land Cruiser 100 (2.0 Land) | .. | .. |
-| Toyota Camry 2025 Hybrid (XV80) | [Ddiaz Design](https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae) | CC BY-NC-SA 4.0 |
+| Toyota Camry 2025 Hybrid (XV80) | [..](https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae) | .. |
 <!-- /cars -->
 
 ---
