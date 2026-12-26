@@ -91,6 +91,26 @@
         "size": "100",
         "title": "camry25"
       }
+    },
+    {
+      "id": "car4",
+      "title": "سيارة جديدة",
+      "notes": [],
+      "credit": "..",
+      "license": "..",
+      "page": "",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/dlc.rpf",
+      "file": "dlc.rpf",
+      "size": 54566912,
+      "sha256": "2add5a9ecd15c42645446b4b9e6e55e51b268c8e349d07ab4f34f733a7cf8531",
+      "tested": "",
+      "names": "",
+      "pictures": [
+        "cars/car4/2a80a85e62.jpg"
+      ],
+      "made": {
+        "own": "1"
+      }
     }
   ]
 }
