@@ -24,7 +24,7 @@
 | Toyota Land Cruiser LC300 2024 | .. | .. |
 | Land Cruiser 100 (2.0 Land) | .. | .. |
 | Toyota Camry 2025 Hybrid (XV80) | .. | .. |
-| سيارة جديدة | .. | .. |
+| GMC | .. | .. |
 <!-- /cars -->
 
 ---
