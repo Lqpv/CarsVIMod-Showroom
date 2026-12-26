@@ -21,8 +21,8 @@
 | | الموديل · Model | الرخصة · Licence |
 | --- | --- | --- |
 | Datsun 240K GT 1972 | [Karol Miklas · Edited by Lqpv](https://sketchfab.com/3d-models/free-1972-datsun-240k-gt-b2303a552b444e5b8637fdf5169b41cb) | CC BY-SA 4.0 |
-| Toyota Land Cruiser LC300 2024 | Lqpv | Lqpv |
-| Land Cruiser 100 (2.0 Land) | .. | .. |
+| Toyota Land Cruiser LC300 2024 | Lqpv | CC BY-SA 4.0 |
+| Land Cruiser 100 (2.0 Land) | Lqpv | . |
 | Toyota Camry 2025 Hybrid (XV80) | .. | .. |
 | GMC | .. | .. |
 <!-- /cars -->
