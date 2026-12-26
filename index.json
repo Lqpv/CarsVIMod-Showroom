@@ -39,29 +39,28 @@
       "id": "lc300",
       "title": "Toyota Land Cruiser LC300 2024",
       "notes": [
-        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
-        "الأنوار والإشارات والبريك الثالث والأبواب والكبوت والشنطة وزجاج الأبواب كلها تشتغل.",
-        "القراج: الصدامات، لون الجلد، الدركسون، الكراسي والقير تأثر عليها.",
-        "اللمبات اللي على باب الشنطة تبقى على الهيكل لما ينفتح."
+        "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
+        "الأنوار والإشارات والأبواب والكبوت والشنطة وزجاج الأبواب تشتغل، ولمبات باب الشنطة تتحرك معه.",
+        "مجرّبة على التحديث الجاي بعد 1.4.0. على 1.4.0 ممكن تختلف لمبات باب الشنطة ومكان الدركسون."
       ],
       "notes_en": [
-        "Tried in the game as a new car. Needs CarsVIMod 1.2.0 or newer.",
-        "All lamps, doors, bonnet, boot and door windows work.",
-        "Garage: bumpers, leather, steering wheel, seats, shifter.",
-        "The lamps on the boot lid stay on the body when it opens."
+        "Fully reworked: every part separated and named. Tried in the game as a new car.",
+        "Lamps, signals, doors, bonnet, boot and door windows work; the boot lamps move with the lid.",
+        "Tried on the update coming after 1.4.0. On 1.4.0 the boot lamps and steering wheel may be off."
       ],
       "credit": "..",
       "license": "..",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/2024_toyota_land_cruiser_lc300_vxr_409_tt.glb",
-      "file": "2024_toyota_land_cruiser_lc300_vxr_409_tt.glb",
-      "size": 64758240,
-      "sha256": "2be3653ebaabef7930c46cdd841700c54ec786f6b41d3ba9a74642b1b7952ea8",
-      "tested": "2026-12-25",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_300.glb",
+      "file": "land_cruiser_300.glb",
+      "size": 50629512,
+      "sha256": "5bd6cae3f00a0dd6a2def40870a9a71a30de1c253cc1fec120e05d79cab76101",
+      "tested": "2026-12-26",
       "names": "",
       "pictures": [
-        "cars/lc300/day1.jpg",
-        "cars/lc300/day2.jpg"
+        "cars/lc300/v2-side.jpg",
+        "cars/lc300/v2-rear.jpg",
+        "cars/lc300/v2-open.jpg"
       ],
       "made": {
         "car": "dorado",
@@ -76,37 +75,34 @@
       "id": "land20",
       "title": "Land Cruiser 100 (2.0 Land)",
       "notes": [
-        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
-        "الأنوار والإشارات والأبواب والكبوت وزجاج الأبواب كلها تشتغل.",
-        "موديل بصيغة قراند 5، ينزل كملف مضغوط واحد."
+        "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
+        "الأنوار والإشارات والأبواب والكبوت وزجاج الأبواب تشتغل، وباب الشنطة يفتح على الجنب.",
+        "مجرّبة على التحديث الجاي بعد 1.4.0. على 1.4.0 ممكن تختلف فتحة باب الشنطة ومكان الدركسون."
       ],
       "notes_en": [
-        "Tried in the game as a new car. Needs CarsVIMod 1.2.0 or newer.",
-        "Lamps, signals, doors, bonnet and door windows all work.",
-        "A GTA V format model, downloaded as one zip file."
+        "Fully reworked: every part separated and named. Tried in the game as a new car.",
+        "Lamps, signals, doors, bonnet and door windows work; the rear door opens sideways.",
+        "Tried on the update coming after 1.4.0. On 1.4.0 the rear door and steering wheel may be off."
       ],
       "credit": "..",
       "license": "..",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip",
-      "file": "land20.zip",
-      "size": 25954729,
-      "sha256": "",
-      "open": "landstalker.yft",
-      "files": [
-        { "file": "land20.zip", "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip", "size": 25954729, "sha256": "33d14ce2be5ff709e9ce3d66144b4e623068dd624a841c5189013c6724f51c68" }
-      ],
-      "tested": "2026-12-25",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_100.glb",
+      "file": "land_cruiser_100.glb",
+      "size": 14999900,
+      "sha256": "1e6d06f455d34e94f2970f7d309bc552bda56be9427d4474bdaf19f9fd64c31d",
+      "tested": "2026-12-26",
       "names": "",
       "pictures": [
-        "cars/land20/day1.jpg",
-        "cars/land20/open.jpg",
-        "cars/land20/night.jpg"
+        "cars/land20/v2-front.jpg",
+        "cars/land20/v2-side.jpg",
+        "cars/land20/v2-open.jpg"
       ],
       "made": {
         "car": "dorado",
         "own": "1",
-        "title": "land100"
+        "title": "land100",
+        "size": "100"
       }
     },
     {
