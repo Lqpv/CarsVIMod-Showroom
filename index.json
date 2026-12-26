@@ -5,10 +5,10 @@
       "id": "lc300",
       "title": "Toyota Land Cruiser LC300 2024",
       "notes": [
-        "تتركّب كسيارة مستقلة جنب سيارات اللعبة، ما تبدّل ولا سيارة.",
-        "القراج: مادة الصدام الأمامي والخلفي، الشكمان، لون الجلد، وتبديل الدركسون والكرسي والقير كلها تأثر عليها.",
-        "الأنوار الأمامية والخلفية والريوس والإشارات في أماكنها، ومعها البريك الثالث.",
-        "باقي: بعض خامات الجلد شكلها يحتاج مراجعة، واللون الثانوي والزخرفة ما لهم أثر للحين، والزجاج ما ينزل."
+        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
+        "الأنوار والإشارات والبريك الثالث والأبواب والكبوت والشنطة وزجاج الأبواب كلها تشتغل.",
+        "القراج: الصدامات، لون الجلد، الدركسون، الكراسي والقير تأثر عليها.",
+        "اللمبات اللي على باب الشنطة تبقى على الهيكل لما ينفتح."
       ],
       "credit": "Ddiaz Design",
       "license": "CC BY-NC-SA 4.0",
@@ -17,12 +17,12 @@
       "file": "2024_toyota_land_cruiser_lc300_vxr_409_tt.glb",
       "size": 64758240,
       "sha256": "2be3653ebaabef7930c46cdd841700c54ec786f6b41d3ba9a74642b1b7952ea8",
-      "tested": "",
+      "tested": "2026-12-25",
       "names": "",
       "pictures": [
-        "cars/lc300/1.jpg",
-        "cars/lc300/2.jpg",
-        "cars/lc300/3.jpg"
+        "cars/lc300/day1.jpg",
+        "cars/lc300/day2.jpg",
+        "cars/lc300/open.jpg"
       ],
       "made": {
         "car": "dorado",
@@ -37,9 +37,9 @@
       "id": "land20",
       "title": "Land Cruiser 100 (2.0 Land)",
       "notes": [
-        "موديل بصيغة قراند 5 (yft مع ملف صوره)، ينزل كملف مضغوط واحد.",
-        "انفتح في المحرر بصوره ومقاسه يناسب سيارة الأساس dorado.",
-        "ما انجرّب في اللعبة للحين: الأنوار وخيارات الكراج عليه ما انشافت."
+        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
+        "الأنوار والإشارات والأبواب والكبوت وزجاج الأبواب كلها تشتغل.",
+        "موديل بصيغة قراند 5، ينزل كملف مضغوط واحد."
       ],
       "credit": "..",
       "license": "..",
@@ -50,17 +50,80 @@
       "sha256": "",
       "open": "landstalker.yft",
       "files": [
-        { "file": "land20.zip", "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip", "size": 25954729, "sha256": "33d14ce2be5ff709e9ce3d66144b4e623068dd624a841c5189013c6724f51c68" }
+        {
+          "file": "land20.zip",
+          "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land20.zip",
+          "size": 25954729,
+          "sha256": "33d14ce2be5ff709e9ce3d66144b4e623068dd624a841c5189013c6724f51c68"
+        }
       ],
-      "tested": "",
+      "tested": "2026-12-25",
       "names": "",
       "pictures": [
-        "cars/land20/1.jpg"
+        "cars/land20/day1.jpg",
+        "cars/land20/open.jpg",
+        "cars/land20/night.jpg"
       ],
       "made": {
         "car": "dorado",
         "own": "1",
         "title": "land100"
+      }
+    },
+    {
+      "id": "camry25",
+      "title": "Toyota Camry 2025 Hybrid (XV80)",
+      "notes": [
+        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
+        "الأنوار والإشارات ولوحة الأرقام في أماكنها، والسواق جالس صح."
+      ],
+      "credit": "Ddiaz Design",
+      "license": "CC BY-NC-SA 4.0",
+      "page": "https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/2025_toyota_camry_xv80_hybrid.glb",
+      "file": "2025_toyota_camry_xv80_hybrid.glb",
+      "size": 72203544,
+      "sha256": "bbcb575afb473d5afab36c4022bd9669e150420e87c9a82c61abb20bcf961a9b",
+      "tested": "2026-12-25",
+      "names": "",
+      "pictures": [
+        "cars/camry25/day1.jpg",
+        "cars/camry25/day2.jpg",
+        "cars/camry25/dusk.jpg"
+      ],
+      "made": {
+        "car": "asterope2",
+        "own": "1",
+        "size": "100",
+        "title": "camry25"
+      }
+    },
+    {
+      "id": "lc79",
+      "title": "Toyota Land Cruiser 2016 (شاص)",
+      "notes": [
+        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
+        "الأنوار والإشارات الجانبية تشتغل، والكبوت والأبواب تفتح، والسواق جالس صح."
+      ],
+      "credit": "DR1KING100K",
+      "license": "CC BY 4.0",
+      "page": "https://sketchfab.com/3d-models/toyota-land-cruiser-2016-76-194b33a136f947b8aec574936aa8681e",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/toyota_land_cruiser_2016__76.glb",
+      "file": "toyota_land_cruiser_2016__76.glb",
+      "size": 40368364,
+      "sha256": "b54caf5db10418251574548986125e2f185d2365d03da67c4404c7ffd81af5de",
+      "tested": "2026-12-25",
+      "names": "",
+      "pictures": [
+        "cars/lc79/day1.jpg",
+        "cars/lc79/day2.jpg",
+        "cars/lc79/dusk.jpg"
+      ],
+      "made": {
+        "car": "rebel",
+        "own": "1",
+        "size": "100",
+        "title": "shas"
       }
     }
   ]
