@@ -40,26 +40,26 @@
       "title": "Toyota Land Cruiser LC300 2024",
       "notes": [
         "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
-        "الأنوار والإشارات والأبواب والكبوت والشنطة وزجاج الأبواب تشتغل، ولمبات باب الشنطة تتحرك معه.",
-        "ركّبها بنسخة CarsVIMod 1.5.0 أو أحدث."
+        "أنوار LED مطابقة للاند الحقيقي: شريط النهار والإشارات والفرامل، ولمبات باب الشنطة تتحرك معه. الأبواب والكبوت والشنطة وزجاج الأبواب تشتغل.",
+        "ركّبها بنسخة CarsVIMod 1.5.1 أو أحدث."
       ],
       "notes_en": [
         "Fully reworked: every part separated and named. Tried in the game as a new car.",
-        "Lamps, signals, doors, bonnet, boot and door windows work; the boot lamps move with the lid.",
-        "Needs CarsVIMod 1.5.0 or newer."
+        "LED lamps matched to the real car: daytime strip, signals and brakes; the boot lamps move with the lid. Doors, bonnet, boot and door windows work.",
+        "Needs CarsVIMod 1.5.1 or newer."
       ],
       "credit": "Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_300.glb",
-      "file": "land_cruiser_300.glb",
-      "size": 50629512,
-      "sha256": "5bd6cae3f00a0dd6a2def40870a9a71a30de1c253cc1fec120e05d79cab76101",
-      "tested": "2026-12-26",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_300_led.glb",
+      "file": "land_cruiser_300_led.glb",
+      "size": 50811616,
+      "sha256": "2cb6bc3d849936f18ccc4b98a4168c5a297fb09bba12b4b56673268241a03ae4",
+      "tested": "2026-12-27",
       "names": "",
       "pictures": [
         "cars/lc300/v2-side.jpg",
-        "cars/lc300/v2-rear.jpg",
+        "cars/lc300/v3-led.jpg",
         "cars/lc300/v2-open.jpg"
       ],
       "made": {
