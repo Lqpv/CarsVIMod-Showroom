@@ -147,6 +147,11 @@
         "الأنوار والإشارات تشتغل، والأبواب تفتح، وباب الصندوق ينزل لتحت.",
         "ركّبها بنسخة CarsVIMod 1.6.1 أو أحدث."
       ],
+      "notes_en": [
+        "Fully reworked: every part separated and named. Tried in the game as a new car.",
+        "Lamps and signals work, doors open, and the tailgate opens downwards.",
+        "Needs CarsVIMod 1.6.1 or newer."
+      ],
       "credit": "Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "",
@@ -166,23 +171,20 @@
         "own": "1",
         "size": "100",
         "title": "sierra24"
-      },
-      "notes_en": [
-        "Fully reworked: every part separated and named. Tried in the game as a new car.",
-        "Lamps and signals work, doors open, and the tailgate opens downwards.",
-        "Needs CarsVIMod 1.6.1 or newer."
-      ]
+      }
     },
     {
       "id": "lc79",
-      "title": "Toyota Land Cruiser 79 (شاص)",
+      "title": "Toyota Land Cruiser (شاص)",
       "notes": [
         "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
+        "الصبغه اللي على الباب في الصوره من تعديلات اللعبه وتقدر تشيلها",
         "الأنوار والإشارات والفرامل تشتغل، والأبواب تفتح، وباب الصندوق ينزل لتحت.",
         "ركّبها بنسخة CarsVIMod 1.6.1 أو أحدث."
       ],
       "notes_en": [
         "Fully reworked: every part separated and named. Tried in the game as a new car.",
+        "الصبغه اللي على الباب في الصوره من تعديلات اللعبه وتقدر تشيلها",
         "Lamps, signals and brakes work, doors open, and the tailgate opens downwards.",
         "Needs CarsVIMod 1.6.1 or newer."
       ],
