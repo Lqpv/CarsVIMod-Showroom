@@ -6,17 +6,17 @@
         "title": "دليل المصمم",
         "text": "الشرح الكامل: التصدير، المقاسات، الأسماء، الأنوار، الأبواب، الداخلية، الفيزياء",
         "file": "guide-ar.pdf",
-        "size": 1365899,
+        "size": 1369804,
         "pages": 15,
-        "sha256": "6d637329ada5da5186a7dfdb43c7ae7bf61deb47e20062757be0042f0bd2a7db"
+        "sha256": "4e2407d11b17a2a70f3d0ea3e21098c5e42bf06e7cd2a76481f6be035cb269b4"
       },
       "en": {
         "title": "The designer's guide",
         "text": "All of it: export, sizes, names, lamps, doors, cabin, physics",
         "file": "guide-en.pdf",
-        "size": 1276684,
+        "size": 1280236,
         "pages": 15,
-        "sha256": "ab06b64bfee64bc503e4b2566f6d735ee7d2056431ecb623ad8693d1264e534f"
+        "sha256": "0324b499de3ba763ce975fe7ff94a74daf356f7065b64980ad474b912f31f222"
       }
     },
     {
