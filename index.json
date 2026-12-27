@@ -109,29 +109,31 @@
       "id": "camry25",
       "title": "Toyota Camry 2025 Hybrid (XV80)",
       "notes": [
-        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.2.0 أو أحدث.",
-        "الأنوار والإشارات ولوحة الأرقام في أماكنها، والسواق جالس صح."
+        "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
+        "الأنوار والإشارات والفرامل ونور اللوحة تشتغل، والأبواب والشنطة تفتح. كشافات الضباب ما تضوي.",
+        "ركّبها بنسخة CarsVIMod 1.6.1 أو أحدث."
       ],
       "notes_en": [
-        "Tried in the game as a new car. Needs CarsVIMod 1.2.0 or newer.",
-        "Lamps, signals and number plates are in their places, and the driver sits right."
+        "Fully reworked: every part separated and named. Tried in the game as a new car.",
+        "Lamps, signals, brakes and the plate light work; doors and boot open. The fog lamps do not light.",
+        "Needs CarsVIMod 1.6.1 or newer."
       ],
       "credit": "Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/2025_toyota_camry_xv80_hybrid.glb",
-      "file": "2025_toyota_camry_xv80_hybrid.glb",
-      "size": 72203544,
-      "sha256": "bbcb575afb473d5afab36c4022bd9669e150420e87c9a82c61abb20bcf961a9b",
-      "tested": "2026-12-25",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/camry_2025.glb",
+      "file": "camry_2025.glb",
+      "size": 29371584,
+      "sha256": "6f4ff15b4e0c03d6cfa11d246996dc955f58b03f34c2e9d8529db4b4a796430b",
+      "tested": "2026-12-27",
       "names": "",
       "pictures": [
-        "cars/camry25/day1.jpg",
-        "cars/camry25/day2.jpg",
-        "cars/camry25/dusk.jpg"
+        "cars/camry25/v2-1.jpg",
+        "cars/camry25/v2-2.jpg",
+        "cars/camry25/v2-3.jpg"
       ],
       "made": {
-        "car": "asterope2",
+        "car": "vstr",
         "own": "1",
         "size": "100",
         "title": "camry25"
@@ -139,22 +141,70 @@
     },
     {
       "id": "car4",
-      "title": "GMC",
-      "notes": [],
+      "title": "GMC Sierra 2024",
+      "notes": [
+        "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
+        "الأنوار والإشارات تشتغل، والأبواب تفتح، وباب الصندوق ينزل لتحت.",
+        "ركّبها بنسخة CarsVIMod 1.6.1 أو أحدث."
+      ],
       "credit": "Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/dlc.rpf",
-      "file": "dlc.rpf",
-      "size": 54566912,
-      "sha256": "2add5a9ecd15c42645446b4b9e6e55e51b268c8e349d07ab4f34f733a7cf8531",
-      "tested": "",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/gmc_sierra_2024.glb",
+      "file": "gmc_sierra_2024.glb",
+      "size": 13330556,
+      "sha256": "0dab734fb686c7707bbf4dbb3cb58f368080e939978a9dad4caada136ff8e089",
+      "tested": "2026-12-27",
       "names": "",
       "pictures": [
-        "cars/car4/2a80a85e62.jpg"
+        "cars/car4/v2-1.jpg",
+        "cars/car4/v2-2.jpg",
+        "cars/car4/v2-3.jpg"
       ],
       "made": {
-        "own": "1"
+        "car": "granger3600lx",
+        "own": "1",
+        "size": "100",
+        "title": "sierra24"
+      },
+      "notes_en": [
+        "Fully reworked: every part separated and named. Tried in the game as a new car.",
+        "Lamps and signals work, doors open, and the tailgate opens downwards.",
+        "Needs CarsVIMod 1.6.1 or newer."
+      ]
+    },
+    {
+      "id": "lc79",
+      "title": "Toyota Land Cruiser 79 (شاص)",
+      "notes": [
+        "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
+        "الأنوار والإشارات والفرامل تشتغل، والأبواب تفتح، وباب الصندوق ينزل لتحت.",
+        "ركّبها بنسخة CarsVIMod 1.6.1 أو أحدث."
+      ],
+      "notes_en": [
+        "Fully reworked: every part separated and named. Tried in the game as a new car.",
+        "Lamps, signals and brakes work, doors open, and the tailgate opens downwards.",
+        "Needs CarsVIMod 1.6.1 or newer."
+      ],
+      "credit": "DR1KING100K · Edited by Lqpv",
+      "license": "CC BY 4.0",
+      "page": "https://sketchfab.com/3d-models/toyota-land-cruiser-2016-76-194b33a136f947b8aec574936aa8681e",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_79.glb",
+      "file": "land_cruiser_79.glb",
+      "size": 9094528,
+      "sha256": "23f928a790cfe3d3b41f0c86ab8feffec91ae44dc0ce0693f22702f0446f6f5a",
+      "tested": "2026-12-27",
+      "names": "",
+      "pictures": [
+        "cars/lc79/v2-1.jpg",
+        "cars/lc79/v2-2.jpg",
+        "cars/lc79/v2-3.jpg"
+      ],
+      "made": {
+        "car": "hellion",
+        "own": "1",
+        "size": "100",
+        "title": "shas79"
       }
     }
   ]

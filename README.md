@@ -24,7 +24,8 @@
 | Toyota Land Cruiser LC300 2024 | Lqpv | CC BY-SA 4.0 |
 | Land Cruiser 100 (2.0 Land) | Lqpv | CC BY-SA 4.0 |
 | Toyota Camry 2025 Hybrid (XV80) | Lqpv | CC BY-SA 4.0 |
-| GMC | Lqpv | CC BY-SA 4.0 |
+| GMC Sierra 2024 | Lqpv | CC BY-SA 4.0 |
+| Toyota Land Cruiser 79 (شاص) | [DR1KING100K · Edited by Lqpv](https://sketchfab.com/3d-models/toyota-land-cruiser-2016-76-194b33a136f947b8aec574936aa8681e) | CC BY 4.0 |
 <!-- /cars -->
 
 ---
