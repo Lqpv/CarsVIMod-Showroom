@@ -20,13 +20,13 @@
 <!-- cars -->
 | | الموديل · Model | الرخصة · Licence |
 | --- | --- | --- |
-| Datsun 240K GT 1972 | Edited by Lqpv | CC BY-NC-SA 4.0 |
-| Toyota Land Cruiser LC300 2024 | Edited by Lqpv | CC BY-NC-SA 4.0 |
-| Land Cruiser 100 (2.0 Land) | Edited by Lqpv | CC BY-NC-SA 4.0 |
-| Toyota Camry 2025 Hybrid (XV80) | Edited by Lqpv | CC BY-NC-SA 4.0 |
-| GMC Sierra 2024 | Edited by Lqpv | CC BY-NC-SA 4.0 |
-| Toyota Land Cruiser (شاص) | Edited by Lqpv | CC BY-NC-SA 4.0 |
-| Nissan Patrol Y61 2016 | Edited by Lqpv | CC BY-NC-SA 4.0 |
+| Datsun 240K GT 1972 | [Karol Miklas · Edited by Lqpv](https://sketchfab.com/3d-models/free-1972-datsun-240k-gt-b2303a552b444e5b8637fdf5169b41cb) | CC BY-SA 4.0 |
+| Toyota Land Cruiser LC300 2024 | [Ddiaz Design · Edited by Lqpv](https://sketchfab.com/3d-models/2024-toyota-land-cruiser-lc300-vxr-409-tt-0937e2b405964856a1aac96f54861274) | CC BY-NC-SA 4.0 |
+| Land Cruiser 100 (2.0 Land) | Edited by Lqpv | CC BY-SA 4.0 |
+| Toyota Camry 2025 Hybrid (XV80) | [Ddiaz Design · Edited by Lqpv](https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae) | CC BY-NC-SA 4.0 |
+| GMC Sierra 2024 | Edited by Lqpv | CC BY-SA 4.0 |
+| Toyota Land Cruiser (شاص) | [DR1KING100K · Edited by Lqpv](https://sketchfab.com/3d-models/toyota-land-cruiser-2016-76-194b33a136f947b8aec574936aa8681e) | CC BY 4.0 |
+| Nissan Patrol Y61 2016 | Edited by Lqpv | — |
 <!-- /cars -->
 
 ---
