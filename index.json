@@ -5,23 +5,25 @@
       "id": "datsun240k",
       "title": "Datsun 240K GT 1972",
       "notes": [
-        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.4.0 أو أحدث.",
+        "مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة. ركّبها بنسخة CarsVIMod 1.7.0 أو أحدث.",
+        "الجنط من الموديل نفسه، وتلقاه في قسم «جنوطي» في القراج لكل السيارات.",
         "معدلة بالكامل: كل قطعة مفصولة ومسمّاة، والداخلية مكمّلة.",
         "خيارات القراج تشتغل عليها: التلبيسات، الصدامات، المرايات، والتنجيد مع الخياط."
       ],
       "notes_en": [
-        "Tried in the game as a new car. Needs CarsVIMod 1.4.0 or newer.",
+        "Tried in the game as a new car. Needs CarsVIMod 1.7.0 or newer.",
+        "Comes with its own rim, also in the garage's \"My Rims\" for every car.",
         "Fully reworked: every part separated and named, cabin completed.",
         "Garage options work: wraps, bumpers, mirrors, upholstery and stitching."
       ],
       "credit": "Karol Miklas · Edited by Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "https://sketchfab.com/3d-models/free-1972-datsun-240k-gt-b2303a552b444e5b8637fdf5169b41cb",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/datsun_240k_gt.glb",
-      "file": "datsun_240k_gt.glb",
-      "size": 13950808,
-      "sha256": "ae02c1abfa6cec3e590f2e9ea1d1005dabb0d85e6168b113e36e12a534df2ae6",
-      "tested": "2026-12-26",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/datsun_240k_gt_rims.glb",
+      "file": "datsun_240k_gt_rims.glb",
+      "size": 13346684,
+      "sha256": "e50e87c5d99e29231df87872d1f379bcca0f1e8676fa651db090d84931f6a356",
+      "tested": "2026-12-29",
       "names": "",
       "pictures": [
         "cars/datsun240k/day1.jpg",
@@ -41,21 +43,23 @@
       "notes": [
         "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
         "أنوار LED مطابقة للاند الحقيقي: شريط النهار والإشارات والفرامل، ولمبات باب الشنطة تتحرك معه. الأبواب والكبوت والشنطة وزجاج الأبواب تشتغل.",
-        "ركّبها بنسخة CarsVIMod 1.5.1 أو أحدث."
+        "الجنط من الموديل نفسه، وتلقاه في قسم «جنوطي» في القراج لكل السيارات.",
+        "ركّبها بنسخة CarsVIMod 1.7.0 أو أحدث."
       ],
       "notes_en": [
         "Fully reworked: every part separated and named. Tried in the game as a new car.",
         "LED lamps matched to the real car: daytime strip, signals and brakes; the boot lamps move with the lid. Doors, bonnet, boot and door windows work.",
-        "Needs CarsVIMod 1.5.1 or newer."
+        "Comes with its own rim, also in the garage's \"My Rims\" for every car.",
+        "Needs CarsVIMod 1.7.0 or newer."
       ],
       "credit": "Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_300_led.glb",
-      "file": "land_cruiser_300_led.glb",
-      "size": 50811616,
-      "sha256": "2cb6bc3d849936f18ccc4b98a4168c5a297fb09bba12b4b56673268241a03ae4",
-      "tested": "2026-12-27",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_300_led_rims.glb",
+      "file": "land_cruiser_300_led_rims.glb",
+      "size": 50481504,
+      "sha256": "3e2d2e4cca13039747adf4e862d42431e76e05b31f6ec55b2bdf06ddb5bbab82",
+      "tested": "2026-12-29",
       "names": "",
       "pictures": [
         "cars/lc300/v2-side.jpg",
@@ -77,21 +81,23 @@
       "notes": [
         "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
         "الأنوار والإشارات والأبواب والكبوت وزجاج الأبواب تشتغل، وباب الشنطة يفتح على الجنب.",
-        "ركّبها بنسخة CarsVIMod 1.5.0 أو أحدث."
+        "الجنط من الموديل نفسه، وتلقاه في قسم «جنوطي» في القراج لكل السيارات.",
+        "ركّبها بنسخة CarsVIMod 1.7.0 أو أحدث."
       ],
       "notes_en": [
         "Fully reworked: every part separated and named. Tried in the game as a new car.",
         "Lamps, signals, doors, bonnet and door windows work; the rear door opens sideways.",
-        "Needs CarsVIMod 1.5.0 or newer."
+        "Comes with its own rim, also in the garage's \"My Rims\" for every car.",
+        "Needs CarsVIMod 1.7.0 or newer."
       ],
       "credit": "Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_100.glb",
-      "file": "land_cruiser_100.glb",
-      "size": 14999900,
-      "sha256": "1e6d06f455d34e94f2970f7d309bc552bda56be9427d4474bdaf19f9fd64c31d",
-      "tested": "2026-12-26",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_100_rims.glb",
+      "file": "land_cruiser_100_rims.glb",
+      "size": 14114132,
+      "sha256": "b3f21b60f4fe1560e37302c86ee6e4ae8189c5b9ac37762614efeee7ad101796",
+      "tested": "2026-12-29",
       "names": "",
       "pictures": [
         "cars/land20/v2-front.jpg",
@@ -111,21 +117,23 @@
       "notes": [
         "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
         "الأنوار والإشارات والفرامل ونور اللوحة تشتغل، والأبواب والشنطة تفتح. كشافات الضباب ما تضوي.",
-        "ركّبها بنسخة CarsVIMod 1.6.1 أو أحدث."
+        "الجنط من الموديل نفسه، وتلقاه في قسم «جنوطي» في القراج لكل السيارات.",
+        "ركّبها بنسخة CarsVIMod 1.7.0 أو أحدث."
       ],
       "notes_en": [
         "Fully reworked: every part separated and named. Tried in the game as a new car.",
         "Lamps, signals, brakes and the plate light work; doors and boot open. The fog lamps do not light.",
-        "Needs CarsVIMod 1.6.1 or newer."
+        "Comes with its own rim, also in the garage's \"My Rims\" for every car.",
+        "Needs CarsVIMod 1.7.0 or newer."
       ],
       "credit": "Lqpv",
       "license": "CC BY-SA 4.0",
       "page": "",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/camry_2025.glb",
-      "file": "camry_2025.glb",
-      "size": 29371584,
-      "sha256": "6f4ff15b4e0c03d6cfa11d246996dc955f58b03f34c2e9d8529db4b4a796430b",
-      "tested": "2026-12-27",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/camry_2025_rims.glb",
+      "file": "camry_2025_rims.glb",
+      "size": 28697496,
+      "sha256": "bcbe89abc90059204d8979fc8ed90be01ecb26107318e7891a4454d2f4faadbf",
+      "tested": "2026-12-29",
       "names": "",
       "pictures": [
         "cars/camry25/v2-1.jpg",
@@ -180,22 +188,24 @@
         "معدلة بالكامل: كل قطعة مفصولة ومسمّاة. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
         "الصبغه اللي على الباب في الصوره من تعديلات اللعبه وتقدر تشيلها",
         "الأنوار والإشارات والفرامل تشتغل، والأبواب تفتح، وباب الصندوق ينزل لتحت.",
-        "ركّبها بنسخة CarsVIMod 1.6.1 أو أحدث."
+        "الجنط من الموديل نفسه، وتلقاه في قسم «جنوطي» في القراج لكل السيارات.",
+        "ركّبها بنسخة CarsVIMod 1.7.0 أو أحدث."
       ],
       "notes_en": [
         "Fully reworked: every part separated and named. Tried in the game as a new car.",
         "الصبغه اللي على الباب في الصوره من تعديلات اللعبه وتقدر تشيلها",
         "Lamps, signals and brakes work, doors open, and the tailgate opens downwards.",
-        "Needs CarsVIMod 1.6.1 or newer."
+        "Comes with its own rim, also in the garage's \"My Rims\" for every car.",
+        "Needs CarsVIMod 1.7.0 or newer."
       ],
       "credit": "DR1KING100K · Edited by Lqpv",
       "license": "CC BY 4.0",
       "page": "https://sketchfab.com/3d-models/toyota-land-cruiser-2016-76-194b33a136f947b8aec574936aa8681e",
-      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_79.glb",
-      "file": "land_cruiser_79.glb",
-      "size": 9094528,
-      "sha256": "23f928a790cfe3d3b41f0c86ab8feffec91ae44dc0ce0693f22702f0446f6f5a",
-      "tested": "2026-12-27",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/land_cruiser_79_rims.glb",
+      "file": "land_cruiser_79_rims.glb",
+      "size": 7062788,
+      "sha256": "408a15bdafe2056e1ebfe78b3725d2e51e5e83ede797b8abe466e050f0f03376",
+      "tested": "2026-12-29",
       "names": "",
       "pictures": [
         "cars/lc79/v2-1.jpg",

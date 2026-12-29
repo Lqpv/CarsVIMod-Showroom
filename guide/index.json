@@ -6,17 +6,17 @@
         "title": "دليل المصمم",
         "text": "الشرح الكامل: التصدير، المقاسات، الأسماء، الأنوار، الأبواب، الداخلية، الفيزياء",
         "file": "guide-ar.pdf",
-        "size": 1369804,
+        "size": 1390536,
         "pages": 15,
-        "sha256": "4e2407d11b17a2a70f3d0ea3e21098c5e42bf06e7cd2a76481f6be035cb269b4"
+        "sha256": "a5f4b29196e66db6b8af966cf484b58592be1f48bb58c4d4486a9d6e3bc3d67c"
       },
       "en": {
         "title": "The designer's guide",
         "text": "All of it: export, sizes, names, lamps, doors, cabin, physics",
         "file": "guide-en.pdf",
-        "size": 1280236,
+        "size": 1297481,
         "pages": 15,
-        "sha256": "0324b499de3ba763ce975fe7ff94a74daf356f7065b64980ad474b912f31f222"
+        "sha256": "66b09db3106abf3623a27272288203cf24c60adc5f804606d9a758b773e43824"
       }
     },
     {
@@ -25,17 +25,17 @@
         "title": "جدول أسماء القطع",
         "text": "اسم كل قطعة وخامتها مع رسمة توضح مكانها",
         "file": "names-ar.pdf",
-        "size": 766792,
+        "size": 766991,
         "pages": 4,
-        "sha256": "468b51b1f590abdbde5fb835cccbc25bb8398c52e9f73ddf37ae3f706be2dbd3"
+        "sha256": "cee39c05dee5a0538ac6b3e27a2872a74b39ea3bb41a36f093d069c10963d6c4"
       },
       "en": {
         "title": "Table of part names",
         "text": "The name and material of every part, with a picture of where it is",
         "file": "names-en.pdf",
-        "size": 747202,
+        "size": 747364,
         "pages": 4,
-        "sha256": "e2f2548304f4df1d4aad646d066effdae848c0a994dd60a570d48d6f040da7c0"
+        "sha256": "239708f8fe93cc463d1d1c9b7b970a8c9893fcd5f341712f8ded621482ca7da1"
       }
     },
     {
@@ -44,17 +44,17 @@
         "title": "قائمة قبل التسليم",
         "text": "صفحة وحدة تراجع عليها سيارتك قبل ما تركّبها",
         "file": "checklist-ar.pdf",
-        "size": 65889,
+        "size": 66572,
         "pages": 1,
-        "sha256": "9ad4340d9947b9588dd55ff72b02089d1b10a4920d32a39e1116531b26966d95"
+        "sha256": "3c6b8ade5f2f0c32bfb1b99c953176322f8aa65201d458a0661cc0bcd36a0717"
       },
       "en": {
         "title": "Final checklist",
         "text": "One page to go over before you install the car",
         "file": "checklist-en.pdf",
-        "size": 58062,
+        "size": 58651,
         "pages": 1,
-        "sha256": "a173d3896934effbddc3ac80ea5107df47e3acbe2592b8a07941a8d1579e85f9"
+        "sha256": "77e52bee41ef57541c3489f8aa203c785b3ae567615d285876f653613cf7c2f1"
       }
     }
   ]
