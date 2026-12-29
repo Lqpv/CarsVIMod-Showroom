@@ -218,6 +218,43 @@
         "size": "100",
         "title": "shas79"
       }
+    },
+    {
+      "id": "patrol61",
+      "title": "Nissan Patrol Y61 2016",
+      "notes": [
+        "معدّلة بالكامل: البودي أنعم، والجنوط والكفرات وتلبيسات الأبواب مرسومة من جديد. مجرّبة في اللعبة كسيارة مستقلة، ما تبدّل ولا سيارة.",
+        "الأنوار والإشارات والكبوت تشتغل، والمرايات تعكس، وباب الشنطة يفتح على الجنب.",
+        "الجنط من الموديل نفسه، وتلقاه في قسم «جنوطي» في القراج لكل السيارات.",
+        "ركّبها بنسخة CarsVIMod 1.7.0 أو أحدث."
+      ],
+      "notes_en": [
+        "Fully reworked: smoother body, with rims, tyres and door cards drawn anew. Tried in the game as a new car.",
+        "Lamps, signals and bonnet work, the mirrors reflect, and the rear door opens sideways.",
+        "Comes with its own rim, also in the garage's \"My Rims\" for every car.",
+        "Needs CarsVIMod 1.7.0 or newer."
+      ],
+      "credit": "iikilly, hilux5577 · Edited by Lqpv",
+      "license": "بإذن صانعيها · With permission",
+      "page": "",
+      "model": "https://github.com/Lqpv/CarsVIMod-Showroom/releases/download/cars/nissan_patrol_y61.glb",
+      "file": "nissan_patrol_y61.glb",
+      "size": 11872580,
+      "sha256": "cb5209624bad29db9907937afdc16fb0b3d4d0f5932b9f6b7fd115366c15dab6",
+      "tested": "2026-12-29",
+      "names": "",
+      "pictures": [
+        "cars/patrol61/front.jpg",
+        "cars/patrol61/rear.jpg",
+        "cars/patrol61/open.jpg",
+        "cars/patrol61/cabin.jpg"
+      ],
+      "made": {
+        "car": "dubsta",
+        "own": "1",
+        "title": "patrol61",
+        "size": "100"
+      }
     }
   ]
 }
