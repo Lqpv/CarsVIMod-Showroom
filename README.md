@@ -26,7 +26,7 @@
 | Toyota Camry 2025 Hybrid (XV80) | [Ddiaz Design · Edited by Lqpv](https://sketchfab.com/3d-models/2025-toyota-camry-xv80-hybrid-53f8cbf2483940fba956f4e740a3a4ae) | CC BY-NC-SA 4.0 |
 | GMC Sierra 2024 | Edited by Lqpv | CC BY-SA 4.0 |
 | Toyota Land Cruiser (شاص) | [DR1KING100K · Edited by Lqpv](https://sketchfab.com/3d-models/toyota-land-cruiser-2016-76-194b33a136f947b8aec574936aa8681e) | CC BY 4.0 |
-| Nissan Patrol Y61 2016 | Edited by Lqpv | — |
+| Nissan Patrol Y61 2016 | Edited by Lqpv | All rights reserved |
 <!-- /cars -->
 
 ---
